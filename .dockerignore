@@ -1,0 +1,9 @@
+backend/venv/
+backend/venv_light/
+backend/__pycache__/
+backend/static/
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+data/
+.git/
